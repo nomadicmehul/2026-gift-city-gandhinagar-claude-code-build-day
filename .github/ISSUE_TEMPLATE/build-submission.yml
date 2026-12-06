@@ -85,6 +85,15 @@ body:
     validations:
       required: true
 
+  - type: input
+    id: sessions
+    attributes:
+      label: Link to your Claude Code sessions
+      description: "The `claude-sessions/` folder in your project repo, with every team member's exported sessions. Judges read them for the final evaluation. See \"Export your Claude Code sessions\" in the README for how."
+      placeholder: https://github.com/your-team/your-project/tree/main/claude-sessions
+    validations:
+      required: true
+
   - type: textarea
     id: media
     attributes:
