@@ -29,9 +29,9 @@ body:
   - type: input
     id: contact
     attributes:
-      label: Email, LinkedIn or X
-      description: How we can reach you. Give at least one. It's shown publicly in this issue.
-      placeholder: you@example.com · linkedin.com/in/you · x.com/you
+      label: LinkedIn or X
+      description: Your LinkedIn or X profile, so we can reach you. It's shown publicly in this issue.
+      placeholder: linkedin.com/in/you or x.com/you
     validations:
       required: true
 
