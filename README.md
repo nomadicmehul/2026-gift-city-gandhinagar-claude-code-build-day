@@ -28,6 +28,71 @@ We don't tell you what to build. You decide. Pick one of three tracks, each test
 | 🚀 **Breakthrough** | Build something you couldn't build before. Bring a problem the previous model couldn't handle and see how far the new one gets. | Reasoning, long context and agentic depth. The comparison to what came before is the point. |
 | 🛠️ **Everyday** | Build something that solves a real problem in your life. | Reliability, tool use, and fit into real workflows. |
 
+## Working demos
+
+Not sure what to build? These five prompts are the working demos from the opening talk. Pick one as your starting point, remix it, or use them for ideas. Paste a prompt into Claude Code in your team folder and see how far Fable 5.2 gets.
+
+### 1. Invent a brand-new board game
+
+```text
+Invent a brand-new board game, then build it with no libraries and no
+internet. The game should be truly original, not a twist on chess or
+checkers: quick to learn, fair to both sides, and deep enough to stay
+interesting. Teach the rules inside the app with a short illustrated
+walkthrough. Let me play against a computer opponent that thinks ahead
+with real game-tree search and plays well, with a difficulty setting, a
+hint button for me, and a "Why this move?" button that shows what it was
+weighing.
+```
+
+### 2. A tiny computer built from scratch
+
+```text
+Build a tiny computer from scratch, with no libraries. Invent your own
+small CPU and instruction set, write an assembler for it, then write a
+little playable game in that assembly language, like Snake or Pong. Run
+the game on an emulator of your CPU and show everything working live: the
+game screen, the registers, memory lighting up as it's read and written,
+and the line of code running now. Add an editor where I can change the
+program, reassemble it and run it, with pause, step and speed controls.
+```
+
+### 3. A tiny living village
+
+```text
+Build a tiny living village, with no libraries and no image files. Twelve
+villagers go about their days with needs, jobs, memories and opinions of
+each other. They meet, trade, fall out, make up, and pass on rumors that
+change as they spread, so stories emerge on their own. Draw the village
+from above in a cozy style with a day and night cycle. Let me click any
+villager to see how they feel about everyone else and read their diary,
+written from what really happened to them, not from canned lines.
+```
+
+### 4. A solar system with real gravity
+
+```text
+Build a solar system simulator with no libraries and no internet. Use
+real gravity: every planet pulls on every other with its real mass, and
+each planet starts where it actually is on today's date. Add a date
+picker, a speed control from one day to one year per second, zoom and
+pan, and glowing, labeled planets with orbit trails. Show a live readout
+of how many days each planet takes to go around the Sun. Earth's should
+come out at about 365.
+```
+
+### 5. A virtual wind tunnel with real 2D airflow
+
+```text
+Build a virtual wind tunnel with no libraries. Simulate real 2D airflow,
+not a canned animation, fast enough to run smoothly in the browser. Air
+flows in from the left. I can draw any shape into the flow with my mouse
+and erase it again, and there are presets like a cylinder, a wing and a
+row of buildings. Color the air by speed or by swirl, add smoke trails,
+and show a live drag readout. Behind the cylinder, vortices should peel
+off left and right in a steady rhythm.
+```
+
 ## Before you arrive
 
 1. Bring your laptop and charger.
