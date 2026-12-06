@@ -30,9 +30,11 @@ We don't tell you what to build. You decide. Pick one of three tracks, each test
 
 ## Working demos
 
-Not sure what to build? These five prompts are the working demos from the opening talk. Pick one as your starting point, remix it, or use them for ideas. Paste a prompt into Claude Code in your team folder and see how far Fable 5.2 gets.
+Not sure what to build? These five prompts are the working demos from the opening talk, each with a screenshot of the result. Pick one as your starting point, remix it, or use them for ideas. Paste a prompt into Claude Code in your team folder and see how far Fable 5.2 gets.
 
 ### 1. Invent a brand-new board game
+
+<a href="docs/images/demos/1-board-game.jpg"><img src="docs/images/demos/1-board-game.jpg" alt="Lumen, a two-player board game of light and shadow, with the computer's reasoning panel" width="760"></a>
 
 ```text
 Invent a brand-new board game, then build it with no libraries and no
@@ -47,6 +49,8 @@ weighing.
 
 ### 2. A tiny computer built from scratch
 
+<a href="docs/images/demos/2-tiny-computer.jpg"><img src="docs/images/demos/2-tiny-computer.jpg" alt="TINY-16, a homemade CPU emulator running Snake, with registers, memory and the assembly source" width="760"></a>
+
 ```text
 Build a tiny computer from scratch, with no libraries. Invent your own
 small CPU and instruction set, write an assembler for it, then write a
@@ -58,6 +62,8 @@ program, reassemble it and run it, with pause, step and speed controls.
 ```
 
 ### 3. A tiny living village
+
+<a href="docs/images/demos/3-living-village.jpg"><img src="docs/images/demos/3-living-village.jpg" alt="Hollowmere, a village seen from above, with the rumor mill, a villager's opinions and her diary" width="760"></a>
 
 ```text
 Build a tiny living village, with no libraries and no image files. Twelve
@@ -71,6 +77,8 @@ written from what really happened to them, not from canned lines.
 
 ### 4. A solar system with real gravity
 
+<a href="docs/images/demos/4-solar-system.jpg"><img src="docs/images/demos/4-solar-system.jpg" alt="Orrery, a solar system simulator with orbit trails and live orbital periods; Earth's year measures 365.27 days" width="760"></a>
+
 ```text
 Build a solar system simulator with no libraries and no internet. Use
 real gravity: every planet pulls on every other with its real mass, and
@@ -82,6 +90,8 @@ come out at about 365.
 ```
 
 ### 5. A virtual wind tunnel with real 2D airflow
+
+<a href="docs/images/demos/5-wind-tunnel.jpg"><img src="docs/images/demos/5-wind-tunnel.jpg" alt="Aerolab, a wind tunnel with vortices shedding behind a cylinder and a live drag readout" width="760"></a>
 
 ```text
 Build a virtual wind tunnel with no libraries. Simulate real 2D airflow,
