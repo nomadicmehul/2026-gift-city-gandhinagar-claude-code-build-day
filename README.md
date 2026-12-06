@@ -121,7 +121,7 @@ Submissions go through a GitHub issue form. Each submission becomes an issue tha
 - **Submit before code freeze.** The organisers announce it at least 10 minutes before the deadline.
 - **Have a link ready:** a GitHub repo, App Store link or website, plus screenshots or a video. No screenshots? Share a live URL we can try.
 - You need a GitHub account to open an issue.
-- ⚠️ This repository is **public**, so everything in the form, including your email, LinkedIn or X, is visible to anyone.
+- ⚠️ This repository is **public**, so everything in the form, including your LinkedIn or X profile, is visible to anyone.
 
 Need to change something after submitting? Edit your issue. Don't open a second one.
 
