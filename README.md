@@ -20,6 +20,8 @@ An evening Claude Code Build Day for developers in GIFT City, Gandhinagar. Anthr
 
 Presented by [Claude Community Events](https://luma.com/claudecommunity), supported by Anthropic and hosted globally by Claude Community Ambassadors. Hosted by [Mehul Patel](https://nomadicmehul.dev/), Claude Ambassador.
 
+**Venue partner:** SmartNSE
+
 ### How it works
 
 - A short intro to Fable 5.2, Claude Code skills and the Claude Code sandbox.
