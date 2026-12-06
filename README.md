@@ -75,10 +75,10 @@ Submissions go through a GitHub issue form. Each submission becomes an issue tha
 
 **➡️ [Open the Build submission form](https://github.com/nomadicmehul/2026-gift-city-gandhinagar-claude-code-build-day-gift-city/issues/new?template=build-submission.yml)**
 
-- **One submission per team.** One person submits and lists everyone else under *Team members*.
+- **One submission per team.** One person submits and names their teammates under *Anything else*.
 - **Submit before code freeze.** The organisers announce it at least 10 minutes before the deadline.
-- **Your code must be in a public GitHub repository.** Link it in the form.
+- **Have a link ready:** a GitHub repo, App Store link or website, plus screenshots or a video. No screenshots? Share a live URL we can try.
 - You need a GitHub account to open an issue.
-- ⚠️ This repository is **public**, so everything in the form, including your email, is visible to anyone.
+- ⚠️ This repository is **public**, so everything in the form, including your email, LinkedIn or X, is visible to anyone.
 
 Need to change something after submitting? Edit your issue. Don't open a second one.
