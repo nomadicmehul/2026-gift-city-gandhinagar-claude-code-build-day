@@ -8,7 +8,7 @@
 
 🎤 Mehul Patel (Claude Ambassador)
 
-**[🌐 Event Page](https://luma.com/claude-2oo6)** · **[🔗 Claude Community Events](https://luma.com/claudecommunity)**
+**[🌐 Event Page](https://luma.com/claude-2oo6)** · **[🔗 Claude Community Events](https://luma.com/claudecommunity)** · **[🔗 Mehul Patel](https://nomadicmehul.dev/)** · **[🔗 Connect with Mehul](https://nomadicmehul.dev/connect.html)**
 
 `Claude Code` `Claude Fable 5.2` `Claude Code Skills` `Claude Code Sandbox` `AI Agents` `Build Day` `Community`
 
@@ -18,7 +18,9 @@
 
 An evening Claude Code Build Day for developers in GIFT City, Gandhinagar. Anthropic just released **Claude Fable 5.2**, so come build something with it.
 
-Presented by [Claude Community Events](https://luma.com/claudecommunity), supported by Anthropic and hosted globally by Claude Community Ambassadors. Hosted by Mehul Patel, Claude Ambassador.
+Presented by [Claude Community Events](https://luma.com/claudecommunity), supported by Anthropic and hosted globally by Claude Community Ambassadors. Hosted by [Mehul Patel](https://nomadicmehul.dev/), Claude Ambassador.
+
+**Venue partner:** [smartSense](https://www.smartsensesolutions.com/)
 
 ### How it works
 
@@ -94,3 +96,7 @@ Submissions go through a GitHub issue form. Each submission becomes an issue tha
 - ⚠️ This repository is **public**, so everything in the form, including your email, LinkedIn or X, is visible to anyone.
 
 Need to change something after submitting? Edit your issue. Don't open a second one.
+
+## Questions?
+
+Reach the host, [Mehul Patel](https://nomadicmehul.dev/), on **[nomadicmehul.dev/connect](https://nomadicmehul.dev/connect.html)**, or come to the help desk during the event.
