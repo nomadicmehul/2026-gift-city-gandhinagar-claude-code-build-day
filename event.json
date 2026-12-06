@@ -1,0 +1,30 @@
+{
+  "title": "Gift-city Gandhinagar | Claude Code Build Day",
+  "event": "Gift-city Gandhinagar | Claude Code Build Day",
+  "type": "Workshop",
+  "location": "Ahmedabad, India",
+  "about": "​Join a Claude Community Event, organized by local enthusiasts for everyone who loves building with Claude!",
+  "date": "2026-12-06",
+  "speakers": [
+    "Mehul Patel"
+  ],
+  "topics": [
+    "Open Source",
+    "Docker sandbox",
+    "AIOps",
+    "DevOps",
+    "Community",
+    "Claude Code",
+    "Workshop",
+    "AI Agents"
+  ],
+  "links": [
+    {
+      "type": "event",
+      "label": "Event Page",
+      "url": "https://luma.com/claude-2oo6"
+    }
+  ],
+  "poster": "event/poster.png",
+  "updated": "2026-12-06"
+}
