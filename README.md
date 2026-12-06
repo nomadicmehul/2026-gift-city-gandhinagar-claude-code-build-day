@@ -8,46 +8,9 @@
 
 🎤 Mehul Patel (Claude Ambassador)
 
-**[🌐 Event Page](https://luma.com/claude-2oo6)** · **[🔗 Claude Community Events](https://luma.com/claudecommunity)** · **[🔗 Mehul Patel](https://nomadicmehul.dev/)** · **[🔗 Connect with Mehul](https://nomadicmehul.dev/connect.html)**
+**[🌐 Event Page](https://luma.com/claude-2oo6)** · **[🔗 Claude Community Events](https://luma.com/claudecommunity)** · **[🔗 Venue partner: smartSense](https://www.smartsensesolutions.com/)**
 
 `Claude Code` `Claude Fable 5.2` `Claude Code Skills` `Claude Code Sandbox` `AI Agents` `Build Day` `Community`
-
-## About
-
-**Join a Claude Community Event, organized by local enthusiasts for everyone who loves building with Claude!**
-
-An evening Claude Code Build Day for developers in GIFT City, Gandhinagar. Anthropic just released **Claude Fable 5.2**, so come build something with it.
-
-Presented by [Claude Community Events](https://luma.com/claudecommunity), supported by Anthropic and hosted globally by Claude Community Ambassadors. Hosted by [Mehul Patel](https://nomadicmehul.dev/), Claude Ambassador.
-
-**Venue partner:** [smartSense](https://www.smartsensesolutions.com/)
-
-### How it works
-
-- A short intro to Fable 5.2, Claude Code skills and the Claude Code sandbox.
-- Three tracks are shared: **Delight**, **Breakthrough** and **Everyday**. Pick one and build whatever you like within it. See [The build challenge](#the-build-challenge).
-- Work in small teams, often with people you've just met.
-- At the end, every team shows what it built.
-
-### Agenda
-
-1. What's new in Fable 5.2
-2. Building working demos: a walkthrough of the 3 tracks
-3. Time to build: pick a track and build something, solo or in a team
-4. Community demos and wrap-up: two minutes per team, judging optional
-5. Feedback and sharing: feedback form, group photo, and your builds
-
-### Who it's for
-
-Developers and builders from GIFT City, Gandhinagar and Ahmedabad. You don't need prior Claude Code experience, but you should be comfortable writing code.
-
-### What to bring
-
-- Your laptop and charger.
-- Claude Code installed and signed in to your Claude account. Please set this up **before** you arrive.
-- Come solo or with friends. We'll help everyone find a team.
-
-Snacks and dinner are provided.
 
 <!-- event:end -->
 
@@ -99,4 +62,4 @@ Need to change something after submitting? Edit your issue. Don't open a second 
 
 ## Questions?
 
-Reach the host, [Mehul Patel](https://nomadicmehul.dev/), on **[nomadicmehul.dev/connect](https://nomadicmehul.dev/connect.html)**, or come to the help desk during the event.
+**[Connect with the host](https://nomadicmehul.dev/connect.html)**, or come to the help desk during the event.
