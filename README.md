@@ -121,6 +121,54 @@ claude
 
 Don't paste API keys or passwords into Claude Code. Keep them in environment variables or a `.env` file.
 
+## Export your Claude Code sessions
+
+Judges read your Claude Code sessions for the final evaluation. They show how you worked with Claude, not just what you ended up with. **Every team member** exports their own sessions and commits them to your project repo before code freeze.
+
+1. **Reopen a session you used for the project.** From your team folder:
+
+   ```bash
+   cd buildday-yourteam
+   claude --resume
+   ```
+
+   Pick a session from the list. `claude --continue` reopens the most recent one. In VS Code, use **Session history** at the top of the Claude Code panel.
+
+2. **Export it.** Type `/export` and choose to copy it to the clipboard. Paste it into a new file in your repo named `claude-sessions/<your-name>-1.txt`.
+
+3. **Repeat for each session** you used, numbering the files: `-2.txt`, `-3.txt`, and so on.
+
+4. **Check for secrets.** An export is the plain text of the whole conversation. Search your files and delete any API keys, tokens or passwords before you commit:
+
+   ```bash
+   grep -n -i -E "api[_-]?key|token|secret|password|sk-ant" claude-sessions/*
+   ```
+
+5. **Commit and push:**
+
+   ```bash
+   git add claude-sessions
+   git commit -m "Add Claude Code sessions"
+   git push
+   ```
+
+6. **Link the folder in the submission form**, under *Link to your Claude Code sessions*.
+
+Using the Code tab in the Claude desktop app? Try `/export` there too. If it isn't available, come to the help desk.
+
+<details>
+<summary>Optional: add the full session transcripts</summary>
+
+Claude Code also saves every session as a `.jsonl` file in `~/.claude/projects/` (on Windows, `%USERPROFILE%\.claude\projects\`). The folder is named after your project's full path, with every character that isn't a letter or a digit turned into `-`, so it ends in `-buildday-yourteam`.
+
+These files have more detail than `/export`, including every tool call. They also include the full contents of any file Claude read, such as a `.env` file. Only commit them after you've checked them for secrets.
+
+```bash
+cp ~/.claude/projects/*-buildday-yourteam/*.jsonl claude-sessions/
+```
+
+</details>
+
 ## Submit your build
 
 Submissions go through a GitHub issue form. Each submission becomes an issue that the organisers review.
@@ -128,6 +176,7 @@ Submissions go through a GitHub issue form. Each submission becomes an issue tha
 **➡️ [Open the Build submission form](https://github.com/nomadicmehul/2026-gift-city-gandhinagar-claude-code-build-day-gift-city/issues/new?template=build-submission.yml)**
 
 - **One submission per team.** One person submits and names their teammates under *Anything else*.
+- **Include your Claude Code sessions** in a `claude-sessions/` folder in your repo, and link it in the form. See [Export your Claude Code sessions](#export-your-claude-code-sessions).
 - **Submit before code freeze.** The organisers announce it at least 10 minutes before the deadline.
 - **Have a link ready:** a GitHub repo, App Store link or website, plus screenshots or a video. No screenshots? Share a live URL we can try.
 - You need a GitHub account to open an issue.
