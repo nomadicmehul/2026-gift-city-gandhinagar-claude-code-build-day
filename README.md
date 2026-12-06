@@ -4,30 +4,81 @@
 
 # Gift-city Gandhinagar | Claude Code Build Day
 
-**Workshop** at **Gift-city Gandhinagar | Claude Code Build Day** · 📅 Sun, 6 Dec 2026 · 📍 Ahmedabad, India
+**Build Day** at **Gift-city Gandhinagar | Claude Code Build Day** · 📅 Sun, 6 Dec 2026 · 📍 GIFT City, Gandhinagar, Gujarat, India
 
-🎤 Mehul Patel
+🎤 Mehul Patel (Claude Ambassador)
 
-**[🌐 Event Page](https://luma.com/claude-2oo6)**
+**[🌐 Event Page](https://luma.com/claude-2oo6)** · **[🔗 Claude Community Events](https://luma.com/claudecommunity)**
 
-`Open Source` `Docker sandbox` `AIOps` `DevOps` `Community` `Claude Code` `Workshop` `AI Agents`
+`Claude Code` `Claude Fable 5.2` `Claude Code Skills` `Claude Code Sandbox` `AI Agents` `Build Day` `Community`
 
 ## About
 
-​Join a Claude Community Event, organized by local enthusiasts for everyone who loves building with Claude!
+**Join a Claude Community Event, organized by local enthusiasts for everyone who loves building with Claude!**
+
+An evening Claude Code Build Day for developers in GIFT City, Gandhinagar. Anthropic just released **Claude Fable 5.2**, so come build something with it.
+
+Presented by [Claude Community Events](https://luma.com/claudecommunity), supported by Anthropic and hosted globally by Claude Community Ambassadors. Hosted by Mehul Patel, Claude Ambassador.
+
+### How it works
+
+- A short intro to Fable 5.2, Claude Code skills and the Claude Code sandbox.
+- Two problem statements are shared. Pick one, or bring your own idea.
+- Work in small teams, often with people you've just met.
+- At the end, every team shows what it built.
+
+### Agenda
+
+1. What's new in Fable 5.2
+2. Building working demos: a walkthrough of the tracks
+3. Time to build: pick a track and build something, solo or in a team
+4. Community demos and wrap-up: two minutes per team, judging optional
+5. Feedback and sharing: feedback form, group photo, and your builds
+
+### Who it's for
+
+Developers and builders from GIFT City, Gandhinagar and Ahmedabad. You don't need prior Claude Code experience, but you should be comfortable writing code.
+
+### What to bring
+
+- Your laptop and charger.
+- Claude Code installed and signed in to your Claude account. Please set this up **before** you arrive.
+- Come solo or with friends. We'll help everyone find a team.
+
+Snacks and dinner are provided.
 
 <!-- event:end -->
 
-## Demo
+<!-- Everything below the event section is hand-written: it's never overwritten by the event-info workflow. -->
 
-<!-- Everything below the event section is yours: setup steps, how to run the demo, notes. It's never overwritten. -->
+## Before you arrive
 
-### Prerequisites
+1. Bring your laptop and charger.
+2. Install [Claude Code](https://docs.claude.com/en/docs/claude-code/overview) and sign in. Check it works: run `claude` in a terminal and make sure it answers, or start a test session in the Code tab of the Claude desktop app.
+3. *(Optional)* Set up **secondSense** if you want a personal Coach report and a Build Day card after the event. It takes about 10 minutes: **[Build Day setup guide](docs/build-day-setup.md)**. Read [what it collects](docs/build-day-setup.md#what-gets-collected) before you connect. You can take part fully without it.
 
--
+## On the day
 
-### Run it
+You get your team name at check-in. Everyone on the team works in a folder with the same name:
 
 ```bash
-
+mkdir buildday-yourteam
+cd buildday-yourteam
+claude
 ```
+
+Don't paste API keys or passwords into Claude Code. Keep them in environment variables or a `.env` file.
+
+## Submit your build
+
+Submissions go through a GitHub issue form. Each submission becomes an issue that the organisers review.
+
+**➡️ [Open the Build submission form](https://github.com/nomadicmehul/2026-gift-city-gandhinagar-claude-code-build-day-gift-city/issues/new?template=build-submission.yml)**
+
+- **One submission per team.** One person submits and lists everyone else under *Team members*.
+- **Submit before code freeze.** The organisers announce it at least 10 minutes before the deadline.
+- **Your code must be in a public GitHub repository.** Link it in the form.
+- You need a GitHub account to open an issue.
+- ⚠️ This repository is **public**, so everything in the form, including your email, is visible to anyone.
+
+Need to change something after submitting? Edit your issue. Don't open a second one.

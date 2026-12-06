@@ -1,0 +1,122 @@
+name: "🚀 Build submission"
+description: Submit what your team built at the GIFT City Claude Code Build Day. One submission per team.
+title: "[submission] <project name>"
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for building with us! Fill this in **once per team**, before code freeze. The organisers review every submission here.
+
+        ⚠️ **This repository is public.** Everything you write in this form, including your email, can be seen by anyone on the internet. Don't paste passwords, API keys or other secrets.
+
+  - type: input
+    id: first-name
+    attributes:
+      label: First name
+      placeholder: Asha
+    validations:
+      required: true
+
+  - type: input
+    id: last-name
+    attributes:
+      label: Last name
+      placeholder: Shah
+    validations:
+      required: true
+
+  - type: input
+    id: email
+    attributes:
+      label: Email
+      description: The email you registered with on Luma. It's shown publicly in this issue.
+      placeholder: you@example.com
+    validations:
+      required: true
+
+  - type: input
+    id: team-name
+    attributes:
+      label: Team name
+      description: The team name you got at check-in. Write "Solo" if you built alone.
+      placeholder: buildday-yourteam
+    validations:
+      required: true
+
+  - type: textarea
+    id: team-members
+    attributes:
+      label: Team members
+      description: One per line, with first and last name, plus a GitHub username if they have one. Include yourself.
+      placeholder: |
+        Asha Shah (@ashashah)
+        Rohan Mehta (@rohanm)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: track
+    attributes:
+      label: Track
+      options:
+        - Problem statement 1
+        - Problem statement 2
+        - Our own idea
+    validations:
+      required: true
+
+  - type: input
+    id: project-name
+    attributes:
+      label: Project name
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What did you build?
+      description: The problem, who it's for, and what works today. A few sentences is enough.
+    validations:
+      required: true
+
+  - type: input
+    id: repo
+    attributes:
+      label: Code repository
+      description: Link to a public GitHub repository with your code.
+      placeholder: https://github.com/your-team/your-project
+    validations:
+      required: true
+
+  - type: input
+    id: demo
+    attributes:
+      label: Demo link or video
+      description: Optional. A live URL, or a short screen recording (YouTube, Loom, or drag a video file here).
+      placeholder: https://
+
+  - type: textarea
+    id: claude-usage
+    attributes:
+      label: How did you use Claude Code?
+      description: Fable 5.2, skills, the sandbox, subagents, hooks, MCP servers… What helped most, and what got in the way?
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Optional. Drag images here.
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirm
+      options:
+        - label: Our team built this during the Build Day (using existing libraries and APIs is fine).
+          required: true
+        - label: The organisers may show this project, our names and the repository link in event recaps and on social media.
+          required: false

@@ -3,3 +3,6 @@ contact_links:
   - name: "🎛️ Demo Studio"
     url: https://nomadicmehul.dev/demo-studio.html
     about: Edit this repo's event details with a calendar, live preview and file uploads.
+  - name: "📅 Event page (Luma)"
+    url: https://luma.com/claude-2oo6
+    about: Date, venue and agenda for the GIFT City Claude Code Build Day.
