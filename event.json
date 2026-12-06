@@ -3,7 +3,7 @@
   "event": "Gift-city Gandhinagar | Claude Code Build Day",
   "type": "Build Day",
   "location": "GIFT City, Gandhinagar, Gujarat, India",
-  "about": "**Join a Claude Community Event, organized by local enthusiasts for everyone who loves building with Claude!**\n\nAn evening Claude Code Build Day for developers in GIFT City, Gandhinagar. Anthropic just released **Claude Fable 5.2**, so come build something with it.\n\nPresented by [Claude Community Events](https://luma.com/claudecommunity), supported by Anthropic and hosted globally by Claude Community Ambassadors. Hosted by Mehul Patel, Claude Ambassador.\n\n### How it works\n\n- A short intro to Fable 5.2, Claude Code skills and the Claude Code sandbox.\n- Three tracks are shared: **Delight**, **Breakthrough** and **Everyday**. Pick one and build whatever you like within it. See [The build challenge](#the-build-challenge).\n- Work in small teams, often with people you've just met.\n- At the end, every team shows what it built.\n\n### Agenda\n\n1. What's new in Fable 5.2\n2. Building working demos: a walkthrough of the 3 tracks\n3. Time to build: pick a track and build something, solo or in a team\n4. Community demos and wrap-up: two minutes per team, judging optional\n5. Feedback and sharing: feedback form, group photo, and your builds\n\n### Who it's for\n\nDevelopers and builders from GIFT City, Gandhinagar and Ahmedabad. You don't need prior Claude Code experience, but you should be comfortable writing code.\n\n### What to bring\n\n- Your laptop and charger.\n- Claude Code installed and signed in to your Claude account. Please set this up **before** you arrive.\n- Come solo or with friends. We'll help everyone find a team.\n\nSnacks and dinner are provided.",
+  "about": "**Join a Claude Community Event, organized by local enthusiasts for everyone who loves building with Claude!**\n\nAn evening Claude Code Build Day for developers in GIFT City, Gandhinagar. Anthropic just released **Claude Fable 5.2**, so come build something with it.\n\nPresented by [Claude Community Events](https://luma.com/claudecommunity), supported by Anthropic and hosted globally by Claude Community Ambassadors. Hosted by [Mehul Patel](https://nomadicmehul.dev/), Claude Ambassador.\n\n### How it works\n\n- A short intro to Fable 5.2, Claude Code skills and the Claude Code sandbox.\n- Three tracks are shared: **Delight**, **Breakthrough** and **Everyday**. Pick one and build whatever you like within it. See [The build challenge](#the-build-challenge).\n- Work in small teams, often with people you've just met.\n- At the end, every team shows what it built.\n\n### Agenda\n\n1. What's new in Fable 5.2\n2. Building working demos: a walkthrough of the 3 tracks\n3. Time to build: pick a track and build something, solo or in a team\n4. Community demos and wrap-up: two minutes per team, judging optional\n5. Feedback and sharing: feedback form, group photo, and your builds\n\n### Who it's for\n\nDevelopers and builders from GIFT City, Gandhinagar and Ahmedabad. You don't need prior Claude Code experience, but you should be comfortable writing code.\n\n### What to bring\n\n- Your laptop and charger.\n- Claude Code installed and signed in to your Claude account. Please set this up **before** you arrive.\n- Come solo or with friends. We'll help everyone find a team.\n\nSnacks and dinner are provided.",
   "date": "2026-12-06",
   "speakers": [
     "Mehul Patel (Claude Ambassador)"
@@ -27,6 +27,16 @@
       "type": "other",
       "label": "Claude Community Events",
       "url": "https://luma.com/claudecommunity"
+    },
+    {
+      "type": "other",
+      "label": "Mehul Patel",
+      "url": "https://nomadicmehul.dev/"
+    },
+    {
+      "type": "other",
+      "label": "Connect with Mehul",
+      "url": "https://nomadicmehul.dev/connect.html"
     }
   ],
   "poster": "event/poster.png",
