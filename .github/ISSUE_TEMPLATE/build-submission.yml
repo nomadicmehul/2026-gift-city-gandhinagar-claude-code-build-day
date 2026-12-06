@@ -42,6 +42,18 @@ body:
     validations:
       required: true
 
+  - type: dropdown
+    id: track
+    attributes:
+      label: Track
+      description: Which challenge did you build for?
+      options:
+        - "✨ Delight: surprising, beautiful or fun"
+        - "🚀 Breakthrough: something you couldn't build before"
+        - "🛠️ Everyday: solves a real problem in your life"
+    validations:
+      required: true
+
   - type: textarea
     id: description
     attributes:

@@ -23,14 +23,14 @@ Presented by [Claude Community Events](https://luma.com/claudecommunity), suppor
 ### How it works
 
 - A short intro to Fable 5.2, Claude Code skills and the Claude Code sandbox.
-- Two problem statements are shared. Pick one, or bring your own idea.
+- Three tracks are shared: **Delight**, **Breakthrough** and **Everyday**. Pick one and build whatever you like within it. See [The build challenge](#the-build-challenge).
 - Work in small teams, often with people you've just met.
 - At the end, every team shows what it built.
 
 ### Agenda
 
 1. What's new in Fable 5.2
-2. Building working demos: a walkthrough of the tracks
+2. Building working demos: a walkthrough of the 3 tracks
 3. Time to build: pick a track and build something, solo or in a team
 4. Community demos and wrap-up: two minutes per team, judging optional
 5. Feedback and sharing: feedback form, group photo, and your builds
@@ -50,6 +50,18 @@ Snacks and dinner are provided.
 <!-- event:end -->
 
 <!-- Everything below the event section is hand-written: it's never overwritten by the event-info workflow. -->
+
+## The build challenge
+
+A new model is out, and this room is where we find out what it can do. Use what's new in Fable 5.2 before habits form around the old models, and push it hard.
+
+We don't tell you what to build. You decide. Pick one of three tracks, each testing a different kind of power in the model:
+
+| Track | The invitation | What it tests |
+| --- | --- | --- |
+| ✨ **Delight** | Build something surprising, or beautiful, or fun. The bar: you couldn't have made it this good, this fast, before. | Creativity, taste, and how far the model runs with a loose brief. |
+| 🚀 **Breakthrough** | Build something you couldn't build before. Bring a problem the previous model couldn't handle and see how far the new one gets. | Reasoning, long context and agentic depth. The comparison to what came before is the point. |
+| 🛠️ **Everyday** | Build something that solves a real problem in your life. | Reliability, tool use, and fit into real workflows. |
 
 ## Before you arrive
 
