@@ -173,7 +173,7 @@ cp ~/.claude/projects/*-buildday-yourteam/*.jsonl claude-sessions/
 
 Submissions go through a GitHub issue form. Each submission becomes an issue that the organisers review.
 
-**➡️ [Open the Build submission form](https://github.com/nomadicmehul/2026-gift-city-gandhinagar-claude-code-build-day-gift-city/issues/new?template=build-submission.yml)**
+**➡️ [Open the Build submission form](https://github.com/nomadicmehul/2026-gift-city-gandhinagar-claude-code-build-day/issues/new?template=build-submission.yml)**
 
 - **One submission per team.** One person submits and names their teammates under *Anything else*.
 - **Include your Claude Code sessions** in a `claude-sessions/` folder in your repo, and link it in the form. See [Export your Claude Code sessions](#export-your-claude-code-sessions).
